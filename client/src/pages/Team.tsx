@@ -1,7 +1,9 @@
 import { useQuery } from "@tanstack/react-query";
+import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Skeleton } from "@/components/ui/skeleton";
+import { SEO } from "@/components/SEO";
 import { Linkedin, User } from "lucide-react";
 import type { TeamMember } from "@shared/schema";
 
@@ -24,8 +26,14 @@ export default function Team() {
     boardMembers.filter((m) => m.category === category);
 
   return (
-    <div className="flex flex-col min-h-screen pt-20">
-      <section className="py-16 md:py-24" data-testid="section-team-hero">
+    <>
+      <SEO
+        title="Our Team"
+        description="Meet the passionate individuals driving Lean In MIT Manipal's mission to empower women through leadership and mentorship."
+        keywords="Lean In team, MIT Manipal, leadership team, board members, faculty advisor"
+      />
+      <div className="flex flex-col min-h-screen pt-20">
+        <section className="py-16 md:py-24" data-testid="section-team-hero">
         <div className="max-w-7xl mx-auto px-6 md:px-8">
           <div className="text-center mb-16">
             <h1 className="font-serif text-4xl md:text-5xl font-bold tracking-tight mb-4">
@@ -151,7 +159,8 @@ export default function Team() {
           </a>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 }
 

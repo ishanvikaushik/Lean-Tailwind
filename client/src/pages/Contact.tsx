@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import {
@@ -6,6 +7,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { SEO } from "@/components/SEO";
 import {
   Mail,
   Instagram,
@@ -74,8 +76,14 @@ const faqs = [
 
 export default function Contact() {
   return (
-    <div className="flex flex-col min-h-screen pt-20">
-      <section className="py-16 md:py-24" data-testid="section-contact-hero">
+    <>
+      <SEO
+        title="Contact & Join"
+        description="Join Lean In MIT Manipal! Fill out our membership form or connect with us on social media to become part of our empowering community."
+        keywords="Lean In contact, join, membership, MIT Manipal, social media, connect"
+      />
+      <div className="flex flex-col min-h-screen pt-20">
+        <section className="py-16 md:py-24" data-testid="section-contact-hero">
         <div className="max-w-7xl mx-auto px-6 md:px-8">
           <div className="text-center mb-12">
             <h1 className="font-serif text-4xl md:text-5xl font-bold tracking-tight mb-4">
@@ -207,6 +215,7 @@ export default function Contact() {
           </Accordion>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 }
