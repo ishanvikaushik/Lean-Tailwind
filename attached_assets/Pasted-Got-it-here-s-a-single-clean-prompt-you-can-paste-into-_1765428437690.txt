@@ -1,0 +1,75 @@
+Got it — here’s a **single clean prompt** you can paste into ChatGPT (or keep for yourself) that tells the model exactly how to guide you through building the site **step-by-step** *without* giving the entire code upfront.
+
+Use this as your “master prompt” to drive the full build.
+
+---
+
+# ✅ **Complete Prompt to Build the Lean In MIT Manipal Website (React + Tailwind)**
+
+**Use this prompt:**
+
+---
+
+I want to build a clean, modern, responsive static website for **Lean In — MIT Manipal** inspired by **leanin.org**, but much simpler. I want it done in **2 days**, using **React + Vite + Tailwind CSS**, no backend, no database.
+
+Give me a **step-by-step building flow**, where you guide me through each phase, and I will follow along.
+
+Build this website with the following constraints:
+
+**01. Tech stack**
+
+* React + Vite
+* Tailwind CSS
+* React Router
+* No backend
+* No external CMS
+* Static site, with JSON for team data
+
+**02. Pages required:**
+
+* Home (Hero, what we do, CTA buttons)
+* About chapter
+* Events/Circles page
+* Team (faculty advisor + board members)
+* Contact/Join page
+
+**03. Components to include:**
+
+* Navbar
+* Footer
+* Reusable TeamCard component
+* Optional: small motion/animation suggestions
+
+**04. Design instructions:**
+
+* Light theme, clean, modern
+* Color palette inspired by Lean In (pink + dark navy)
+* Big headings, spaced layout
+* Minimalistic, fast to build
+* Should work on mobile nicely
+
+**05. How I want the guidance:**
+
+* Do *NOT* dump all the code at once.
+* Break it into small, clear steps.
+* For each step:
+
+  * Tell me exactly what file to create or edit
+  * Give only the relevant code snippet (not entire project dump)
+  * Explain why we’re doing the step
+  * Tell me how to test it locally
+
+**06. Final steps:**
+
+* Help me plug in real images and bios for board members + faculty
+* Clean up SEO (title, meta tags)
+* Help me deploy to Vercel
+* Give a simple checklist to confirm everything works
+
+Start by giving me **Step 1: Project setup with Vite + Tailwind**, and wait for me to confirm before moving to Step 2.
+
+---
+
+# That’s it.
+
+Paste this into ChatGPT and it will lead you through the entire build in a controlled, step-by-step way instead of overwhelming you with full code dumps.

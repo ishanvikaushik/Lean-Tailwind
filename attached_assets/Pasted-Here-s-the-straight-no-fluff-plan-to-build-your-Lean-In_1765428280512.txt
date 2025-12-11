@@ -1,0 +1,231 @@
+Here’s the straight, no-fluff plan to build your Lean In MIT Manipal website in 2 days, inspired by **leanin.org**, but scoped so you can finish it without losing your mind.
+
+---
+
+# **1. Decide Your Website Structure (Don’t overthink, just lock it now)**
+
+Minimum clean structure (good enough for any college club):
+
+### **Pages**
+
+1. **Home** – mission, hero section, CTA to join
+2. **About** – what Lean In MIT Manipal is, what you do
+3. **Circles/Events** – ongoing initiatives, upcoming events
+4. **Team** – board members + faculty advisor
+5. **Join/Contact** – Google Form link, email, socials
+
+No backend needed → host static pages → safe and fast.
+
+---
+
+# **2. Tech Stack (Fastest for your 2-day goal)**
+
+Use what lets you ship fastest:
+
+### **Option A — React + Tailwind (Your comfort zone; vibe coding heaven)**
+
+Pros: component reuse, easy styling, responsive by default.
+Use Vite to start in 10 seconds.
+
+### **Option B — Plain HTML + Tailwind (Even faster)**
+
+Pros: zero complexity, deploy instantly.
+Cons: duplication between pages.
+
+If your goal is *nice-looking + fast*, go with **React + Vite + Tailwind**.
+
+---
+
+# **3. Visual Inspiration from LeanIn.org**
+
+LeanIn.org’s theme has these patterns:
+
+* **Big clean hero section** with bold heading
+* **High contrast color scheme**: white, black, pink/red accents
+* **Minimalistic sections** with lots of whitespace
+* **Rounded buttons, modern font, bold headlines**
+* **Grid layout for team photos**
+
+Copy these patterns **in structure**, not design.
+
+---
+
+# **4. Your Build Plan (Hour-by-hour)**
+
+This is how you finish in 2 days without dragging.
+
+---
+
+## **DAY 1 – Build the skeleton**
+
+### **Hour 1: Create the project**
+
+* `npm create vite@latest leanin-site --template react`
+* Install Tailwind
+* Create pages in `/src/pages/`:
+  `Home.jsx`, `About.jsx`, `Events.jsx`, `Team.jsx`, `Contact.jsx`
+* Create a navbar + footer component.
+
+### **Hour 2–5: Build Page Layouts**
+
+Don’t style deeply yet. Just place stuff.
+
+### **Home page structure**
+
+* Hero section
+* Mission statement
+* “What we do” cards
+* CTA: Join Circle → Google Form
+
+### **About page**
+
+* History of Lean In
+* Your college chapter intro
+* Values
+
+### **Events page**
+
+* Grid of “Past Events”
+* Section for upcoming events
+
+### **Team page**
+
+* Placeholder cards for members + faculty
+* You’ll fill images later
+
+### **Contact page**
+
+* Social links
+* Email
+* Form: Just link to Google Form (don’t build a form)
+
+### **Hour 5–6: Navbar + Routing**
+
+Use `react-router-dom`.
+
+### **Hour 6–7: Add responsive layout**
+
+Make sure each page collapses well on mobile.
+
+### **Stop. Day 1 done.**
+
+You have the whole skeleton ready.
+
+---
+
+## **DAY 2 – Make it beautiful + add team section**
+
+### **Hour 1–2: Hero section styling**
+
+Use:
+
+* large bold heading
+* left-aligned text
+* one big CTA button
+* background image with overlay
+
+### **Hour 2–3: Typography & Colors**
+
+Pick:
+
+* **Primary color:** #E61E4D (Lean In pink/red)
+* **Background:** white
+* **Font:** Inter or Poppins
+
+Set in Tailwind config or directly in CSS.
+
+### **Hour 3–5: Team Page**
+
+This is your main dynamic-looking section.
+
+Use a **responsive grid**:
+
+```
+[ Photo ]  [ Photo ]  [ Photo ]
+[ Photo ]  [ Photo ]  [ Photo ]
+```
+
+Each card:
+
+* Circular image
+* Name
+* Position (e.g., Web Dev Head)
+* 1–2 line description
+
+Add faculty advisor section at the top or bottom.
+
+### **Hour 5–6: Mobile polish**
+
+Test:
+
+* Navbar collapse
+* Hero text scaling
+* Grids stacking cleanly
+* Buttons readable
+
+### **Hour 6–7: Add actual photos & content**
+
+Just import JPG/PNG files into `/assets/team/`.
+
+Or if you want it even faster → store URLs in a small JS array:
+
+```js
+const team = [
+  { name: "Ishanvi", role: "Web Dev Head", img: "/team/ishanvi.jpg" },
+  ...
+];
+```
+
+Map over it.
+
+### **Hour 7–8: Deploy**
+
+Deploy to **Vercel** or **Netlify**:
+
+* Connect GitHub
+* Auto deploy
+* You get a clean URL to share
+
+Done.
+
+---
+
+# **5. Things to copy from leanin.org safely**
+
+You *should* copy:
+
+* Layout style
+* Section divisions
+* Typography style
+* Clean whitespace
+
+You *should NOT* copy:
+
+* Exact text
+* Logos
+* Proprietary graphics
+
+---
+
+# **6. Final Add-ons (Only if time left)**
+
+* Simple animations with Framer Motion
+* Scroll reveal
+* Light/dark mode
+* Event carousel
+* FAQ accordion
+
+Optional. Website is already complete without these.
+
+---
+
+# If you want, I can:
+
+✔ Build the folder structure
+✔ Generate all React components
+✔ Give you Tailwind classes for every section
+✔ Create the team grid code
+✔ Design the hero section
+✔ Provide sample text for each page
+
+Just tell me **“Give me the starter React code structure”** or **“Generate the full homepage”**.
